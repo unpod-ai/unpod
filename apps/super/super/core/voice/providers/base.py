@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 from typing import Dict, Any, Optional
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 
 @dataclass
@@ -15,11 +15,11 @@ class CallResult:
     recording_url: Optional[str] = None
     transcript: Optional[list] = None
     error: Optional[str] = None
-    notes: Optional[Dict[str, Any]] = None
+    notes: Optional[Dict[str, Any]] = field(default_factory=dict)
     call_summary: Optional[str] = None
     call_status: Optional[Any] = None
     status_update: Optional[str] = None
-    data: Optional[Dict[str, Any]] = None
+    data: Optional[Dict[str, Any]] = field(default_factory=dict)
     call_start: str = None
     call_end: str = None
     assistant_number: str = None
