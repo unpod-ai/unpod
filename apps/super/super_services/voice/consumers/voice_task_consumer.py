@@ -2204,16 +2204,6 @@ if __name__ == "__main__":
         service.process_single_topic_service()
     # exit(0)
     # thread_id = "552055888261677313"
-    # user = {
-    #     "user_id": 2,
-    #     "username": "dev@unpod.ai",
-    #     "email": "dev@unpod.ai",
-    #     "first_name": "Unpod",
-    #     "last_name": "Unpod 2 3",
-    #     "user_token": "REDACTED",
-    #     "is_active": 1,
-    #     "full_name": "Unpod 2 3",
-    # }
     # user = {'user_id': 51528027, 'username': 'anonymous', 'email': 'anonymous.51528027@unpod.tv', 'first_name': 'Anonymous', 'last_name': 'User', 'user_token': 'ANONYMOUS', 'is_active': True, 'full_name': 'Anonymous User', 'is_anonymous': True, 'space': {'space_token': '3Q4ODI5OSVFIJ2KLO3546EGU', 'org_token': 'KJHWCANOIDUB7DM7JIDU', 'org_id': 37}}
     # data = {'block': 'html', 'block_type': 'question', 'data': {'content': 'A Boy Play with ball', 'files': [{'object_type': 'post', 'object_id': None, 'size': 32085, 'media_id': '401f498a6f1811eeaa1b21d138967907', 'media_type': 'image', 'media_relation': 'attachment', 'name': 'Ques16.png', 'media_url': 'https://ik.imagekit.io/techblog/Ques16.png', 'url': 'https://unpod-back.s3.amazonaws.com/media/private/Ques16.png', 'sequence_number': 0}], 'conversation_type': 'initiate'}, 'parent_id': None, 'pilot': 'question-solver'}
     # asyncio.run(process_task(thread_id, data, user, send_to_chat=True))

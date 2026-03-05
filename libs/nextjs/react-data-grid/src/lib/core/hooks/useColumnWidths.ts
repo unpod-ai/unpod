@@ -21,7 +21,7 @@ export function useColumnWidths<R, SR>(
 ) {
   const prevGridWidthRef = useRef(gridWidth);
   const columnsCanFlex: boolean = columns.length === viewportColumns.length;
-  // check if no. of. columns changed // Added by Unpod
+  // check if no. of. columns changed
   const prevNbOfColumns = useRef(columns.length);
   const nbOfColumnsChanged = columns.length !== prevNbOfColumns.current;
 
@@ -94,7 +94,7 @@ export function useColumnWidths<R, SR>(
     const newTemplateColumns = [...templateColumns];
     const columnsToMeasure: string[] = [];
 
-    // Commented out the below code to allow dynamic columns to resize - Unpod
+    // Commented out the below code to allow dynamic columns to resize
     /*if (column?.fixed && !isNaN(+nextWidth) && +nextWidth > 250) {
       nextWidth = 250;
     }*/

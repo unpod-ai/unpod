@@ -193,7 +193,7 @@ export type DataGridProps<R, SR = unknown, K extends Key = Key> = SharedDivProps
   sortColumns?: Maybe<readonly SortColumn[]>;
   onSortColumnsChange?: Maybe<(sortColumns: SortColumn[]) => void>;
   defaultColumnOptions?: Maybe<DefaultColumnOptions<R, SR>>;
-  // onFill?: Maybe<(event: FillEvent<R>) => R>; // Removed by Unpod
+  // onFill?: Maybe<(event: FillEvent<R>) => R>;
   onCopy?: Maybe<(event: CopyEvent<R>) => void>;
   onPaste?: Maybe<(event: PasteEvent<R>) => R>;
 
@@ -258,7 +258,6 @@ export type DataGridProps<R, SR = unknown, K extends Key = Key> = SharedDivProps
   onLocalFiltersChange?: Maybe<
     Maybe<React.Dispatch<React.SetStateAction<LocalFilter[]>>>
   >;
-  /*Add by Unpod*/
   autoRowHeight?: boolean;
   onInsertRows?: (
     rowIdx: number,
@@ -460,7 +459,7 @@ function DataGrid<R, SR, K extends Key>(
   const [draggedOverRowIdx, setOverRowIdx] = useState<number | undefined>(
     undefined,
   );
-  // Added by Unpod for selection of cells and rows in grid view
+  // For selection of cells and rows in grid view
   const [isDraggingLocked, setDraggingLocked] = useState(false);
   const [draggedOverCellIdx, setOverCellIdx] = useState<number | undefined>(
     undefined,
@@ -884,9 +883,6 @@ function DataGrid<R, SR, K extends Key>(
     latestDraggedOverRowIdx.current = rowIdx;
   }, []);
 
-  /**
-   * Author: Unpod
-   */
   const setDraggedOverCellIdx = useCallback((cellIdx?: number) => {
     setOverCellIdx(cellIdx);
     latestDraggedOverCellIdx.current = cellIdx;
@@ -1679,9 +1675,6 @@ function DataGrid<R, SR, K extends Key>(
     }
   }
 
-  /**
-   * Author: Unpod
-   */
 
   const unsetRangeSelection = useCallback(() => {
     setDragging(false);

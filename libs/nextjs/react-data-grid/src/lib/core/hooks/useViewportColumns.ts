@@ -131,7 +131,7 @@ export function useViewportColumns<R, SR>({
     // if available to ensure they are always visible in the viewport area
     // when scrolling to the right edge of the table container element (scrollable container).
     // This is necessary because the right frozen columns are not included in the viewport columns
-    // when the table is scrolled to the right edge of the table container element. Unpod
+    // when the table is scrolled to the right edge of the table container element.
     const rightFixedColumns = columns.filter(
       (column) => column.fixed === 'right',
     );

@@ -102,7 +102,7 @@ export type DataGridProps<R, SR = unknown, K extends Key = Key> = SharedDivProps
     Maybe<React.Dispatch<React.SetStateAction<FilterType>>>
   >;
   defaultColumnOptions?: Maybe<DefaultColumnOptions<R, SR>>;
-  // onFill?: Maybe<(event: FillEvent<R>) => R>; // Removed by Unpod
+  // onFill?: Maybe<(event: FillEvent<R>) => R>;
   onCopy?: Maybe<(event: CopyEvent<R>) => void>;
   onPaste?: Maybe<(event: PasteEvent<R>) => R>;
 
@@ -371,7 +371,6 @@ export type CellRendererProps<TRow, TSummaryRow> =
   rowSelectionType: 'radio' | 'checkbox';
   // Author Gaurav Kumar
   showBorder: boolean;
-  // Author Unpod
   autoRowHeight?: boolean;
   setDragging: React.Dispatch<React.SetStateAction<boolean>>;
   setDraggedOverCellIdx:
@@ -474,7 +473,6 @@ export type RenderRowProps<TRow, TSummaryRow = unknown> = BaseRenderRowProps<TRo
   setDraggedOverRowIdx: ((overRowIdx: number | undefined) => void) | undefined;
   lastLeftFixedColumnIndex: number;
   rowSelectionType: 'radio' | 'checkbox';
-  // Author Unpod
   autoRowHeight?: boolean;
   setDragging: React.Dispatch<React.SetStateAction<boolean>>;
   setDraggedOverCellIdx:

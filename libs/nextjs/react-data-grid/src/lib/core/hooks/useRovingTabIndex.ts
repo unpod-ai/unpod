@@ -15,7 +15,6 @@ export function useRovingTabIndex(isSelected: boolean) {
     }
   }
 
-  // Updated by Unpod
   // const isFocusable = isSelected && !isChildFocused;
   const isFocusable = isSelected && !isChildFocused;
 

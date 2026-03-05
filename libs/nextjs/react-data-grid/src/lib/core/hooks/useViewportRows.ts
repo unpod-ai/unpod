@@ -29,7 +29,7 @@ export function useViewportRows<R>({
     if (typeof rowHeight === 'number') {
       return {
         totalRowHeight: rowHeight * rows.length,
-        // Updated gridTemplateRows by Unpod
+        // Updated gridTemplateRows
         // gridTemplateRows: ` repeat(${rows.length}, ${rowHeight}px)`,
         gridTemplateRows: autoRowHeight
           ? ` repeat(${rows.length}, auto)`
